@@ -25,7 +25,9 @@ papers:
   - category: Theoretical Exam A
     link: /boxiv/ibo/2015/th_a.pdf
     solutionLink: /boxiv/ibo/2015/th_a_sol.pdf
-    additionalFiles: [/boxiv/ibo/2015/th_sol_key.pdf]
+    additionalFiles:
+      - label: Solution key
+        url: /boxiv/ibo/2015/th_sol_key.pdf
     majorCategory: Theory
 
   - category: Theoretical Exam B

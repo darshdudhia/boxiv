@@ -4,17 +4,22 @@ papers:
   link: /boxiv/sl-bo/2014/sinhala_paper_1.pdf
   solutionLink: /boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2014/sinhala_paper_1_extra1.pdf
+  - label: Paper 2
+    url: /boxiv/sl-bo/2014/sinhala_paper_1_extra1.pdf
   majorCategory: Theory
   note: Paper 2 is attached as an additional file. Marking scheme language is not stated on the organiser's page.
 - category: Tamil (pages 1-2)
   link: /boxiv/sl-bo/2014/tamil_pages_1_2.pdf
   solutionLink: /boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2014/tamil_pages_1_2_extra1.pdf
-  - /boxiv/sl-bo/2014/tamil_pages_1_2_extra2.pdf
-  - /boxiv/sl-bo/2014/tamil_pages_1_2_extra3.pdf
-  - /boxiv/sl-bo/2014/tamil_pages_1_2_extra4.pdf
+  - label: Pages 3–5
+    url: /boxiv/sl-bo/2014/tamil_pages_1_2_extra1.pdf
+  - label: Pages 6–9
+    url: /boxiv/sl-bo/2014/tamil_pages_1_2_extra2.pdf
+  - label: Pages 10–15
+    url: /boxiv/sl-bo/2014/tamil_pages_1_2_extra3.pdf
+  - label: Pages 16–17
+    url: /boxiv/sl-bo/2014/tamil_pages_1_2_extra4.pdf
   majorCategory: Theory
   note: The Tamil paper is published in five page-range files; the remaining four are attached as additional files. Marking
     scheme language is not stated on the organiser's page.

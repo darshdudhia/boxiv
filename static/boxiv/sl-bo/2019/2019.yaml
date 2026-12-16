@@ -11,7 +11,8 @@ papers:
   solutionLink: /boxiv/sl-bo/2019/sinhala_parts_a_and_b_sol.pdf
   answerSheet: /boxiv/sl-bo/2019/sinhala_parts_a_and_b_ans.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2019/tamil_part_a_extra1.pdf
+  - label: Part B
+    url: /boxiv/sl-bo/2019/tamil_part_a_extra1.pdf
   majorCategory: Theory
   note: Part B is attached as an additional file. Marking scheme and answer sheet language are not stated on the organiser's
     page.

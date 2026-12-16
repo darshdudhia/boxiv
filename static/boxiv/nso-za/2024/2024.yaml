@@ -4,7 +4,8 @@ papers:
   link: /boxiv/nso-za/2024/english.pdf
   solutionLink: /boxiv/nso-za/2024/english_sol.pdf
   additionalFiles:
-  - /boxiv/nso-za/2024/english_extra1.pdf
+  - label: Memorandum
+    url: /boxiv/nso-za/2024/english_extra1.pdf
   majorCategory: Theory
   note: Solutions (Q1-100) is the main solutions file; the memorandum is attached as an additional file.
 - category: Afrikaans

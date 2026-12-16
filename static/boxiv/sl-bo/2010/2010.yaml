@@ -8,7 +8,8 @@ papers:
   link: /boxiv/sl-bo/2010/tamil_part_a.pdf
   answerSheet: /boxiv/sl-bo/2010/tamil_part_a_ans.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2010/tamil_part_a_extra1.pdf
+  - label: Part B
+    url: /boxiv/sl-bo/2010/tamil_part_a_extra1.pdf
   majorCategory: Theory
   note: Part B is attached as an additional file.
 - category: English

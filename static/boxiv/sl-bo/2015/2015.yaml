@@ -4,7 +4,8 @@ papers:
   link: /boxiv/sl-bo/2015/sinhala_part_a.pdf
   solutionLink: /boxiv/sl-bo/2015/sinhala_part_a_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2015/sinhala_part_a_extra1.pdf
+  - label: Part B
+    url: /boxiv/sl-bo/2015/sinhala_part_a_extra1.pdf
   majorCategory: Theory
   note: Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page.
 - category: Tamil (Parts A and B)
@@ -16,7 +17,8 @@ papers:
   link: /boxiv/sl-bo/2015/english_part_a.pdf
   solutionLink: /boxiv/sl-bo/2015/sinhala_part_a_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2015/english_part_a_extra1.pdf
+  - label: Part B
+    url: /boxiv/sl-bo/2015/english_part_a_extra1.pdf
   majorCategory: Theory
   note: Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page.
 problems: []

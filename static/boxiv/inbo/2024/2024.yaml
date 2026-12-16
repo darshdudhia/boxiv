@@ -6,5 +6,6 @@ papers:
   solutionLink: /boxiv/inbo/2024/th_sol.pdf
   answerSheet: /boxiv/inbo/2024/th_ans.pdf
   additionalFiles:
-  - /boxiv/inbo/2024/th_hi.pdf
+  - label: Hindi paper
+    url: /boxiv/inbo/2024/th_hi.pdf
 problems: []

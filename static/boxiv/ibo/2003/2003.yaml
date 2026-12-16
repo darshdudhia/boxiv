@@ -9,6 +9,10 @@ papers:
 
   - category: Theoretical Exam
     link: /boxiv/ibo/2003/th.pdf
-    additionalFiles: [/boxiv/ibo/2003/th_a_sol.pdf, /boxiv/ibo/2003/th_b_sol.pdf]
+    additionalFiles:
+      - label: Theory A solutions
+        url: /boxiv/ibo/2003/th_a_sol.pdf
+      - label: Theory B solutions
+        url: /boxiv/ibo/2003/th_b_sol.pdf
     majorCategory: Theory
     note: Question paper combined for versions A/B; solutions published separately per version.

@@ -4,7 +4,7 @@
     "name": "All-Russian School Olympiad in Biology (final stage)",
     "shortName": "ВсОШ Biology",
     "website": "https://vos.olimpiada.ru/",
-    "desc": "The final stage of the All-Russian School Olympiad (ВсОШ) in biology is held each spring and selects Russia's IBO team. Tasks and solutions are published by the olympiad's official portal vos.olimpiada.ru. The year is the end of the school year (2024-25 is listed as 2025). The 2019-20 final stage was not held. All papers are in Russian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://vos.olimpiada.ru/); all rights remain with the original organisers.",
+    "desc": "The final stage of Russia's All-Russian School Olympiad in biology, the contest that picks Russia's IBO team. Archived here are the theory and practical tours for grades 9–11 for 2016–2019 and 2021–2026, in Russian, with theory solutions every year; each year is the end of the school year, and no papers were found for 2020.",
     "summary": "Final stage of Russia's national school olympiad in biology, with theory and practical tours for grades 9, 10 and 11 (in Russian).",
     "icon": "🇷🇺",
     "tag": "National",
@@ -404,7 +404,7 @@
     "name": "Australian Biology Olympiad",
     "shortName": "ABO",
     "website": "https://asi.edu.au/",
-    "desc": "The Australian Biology Olympiad, run as the Australian Science Olympiad Exam (ASOE) Biology / National Qualifying Examination by Australian Science Innovations (ASI), is a national-level theory examination that forms part of Australia's biology olympiad selection pipeline, eventually leading to the International Biology Olympiad (IBO). This archive contains publicly shared question papers and solutions from past editions.\n",
+    "desc": "Australia's national biology exam, the Australian Science Olympiad Exam (ASOE) in Biology run by Australian Science Innovations (ASI), a stage in the selection for Australia's IBO team. Archived here are the papers for 2007–2013, 2015–2016 and 2018–2025, with solutions for all years except 2022 (whose paper has the answers inside it) and a blank answer booklet for 2010; the 2011–2013 and 2015 papers come in two parts.",
     "summary": "National-level biology exam in Australia's science olympiad selection pipeline.",
     "icon": "🇦🇺",
     "tag": "National",
@@ -664,7 +664,7 @@
     "name": "Belarus Republican Biology Olympiad",
     "shortName": "BY Biology",
     "website": "https://adu.by/",
-    "desc": "The Republican Olympiad in Biology is organised by the Belarusian education authorities. Only a few theory tasks that are published on adu.by are linked here, so the archive has large gaps. All papers are in Russian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://adu.by/); all rights remain with the original organisers.",
+    "desc": "Belarus's republican school olympiad in biology, run by the country's education authorities. Archived here are just four theory papers in Russian: grade 11 for 2022, 2023 and 2025 (the last from the final stage) and grade 10 for 2024, so the archive has large gaps.",
     "summary": "Belarus's republican school olympiad in biology; selected stage tasks (in Russian).",
     "icon": "🇧🇾",
     "tag": "National",
@@ -729,7 +729,7 @@
     "name": "Brazilian Biology Olympiad (OBB)",
     "shortName": "OBB",
     "website": "https://olimpiadasdebiologia.butantan.gov.br/",
-    "desc": "The Olimpíada Brasileira de Biologia (OBB) is organised by Instituto Butantan in several phases. Only the phase papers and answer keys whose files could be confirmed are linked here; earlier editions exist on the organiser's site but their file addresses were not confirmed. All papers are in Portuguese.",
+    "desc": "The Brazilian Biology Olympiad (OBB), run by Instituto Butantan in several phases. Archived here are papers in Portuguese for 2013, 2014, 2022 and 2024–2026, phase 2 for most years and phase 1 for 2022 and 2026, with answer keys for 2024, 2025 and 2026 (the 2025 and 2026 keys are for phase 3 only).",
     "summary": "Olimpíada Brasileira de Biologia, run by Instituto Butantan; selected phase papers and answer keys (in Portuguese).",
     "icon": "🇧🇷",
     "tag": "National",
@@ -743,19 +743,19 @@
             "category": "1st phase (XXII OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/1fase_XXII%20OBB%20-%20fonte-18.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           },
           {
             "category": "2nd phase (XXII OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/2fase_XXII%20OBB.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           },
           {
             "category": "3rd phase final answer key (XXII OBB)",
             "solutionLink": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/gabarito-definitivo-prova-fase-3.pdf",
             "majorCategory": "Theory",
-            "note": "Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "Only the final answer key (gabarito definitivo) is included. In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -768,13 +768,13 @@
             "category": "2nd phase (XXI OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/documentos/2025/prova-fase2-obb-18pt.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           },
           {
             "category": "3rd phase final answer key (XXI OBB)",
             "solutionLink": "https://olimpiadasdebiologia.butantan.gov.br/assets/2025/fase3-gabarito-definitivo-0.pdf",
             "majorCategory": "Theory",
-            "note": "Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "Only the final answer key (gabarito definitivo) is included. In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -787,7 +787,7 @@
             "category": "2nd phase B with commented final answer key (XX OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/fase%202B_XX%20OBB_com%20gabarito%20definitivo%20comentado.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -800,13 +800,13 @@
             "category": "1st phase (XVIII OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/XVIII_OBB_prova_1a_fase-site.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           },
           {
             "category": "2nd phase A (XVIII OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/Fase%202A_prova.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -819,7 +819,7 @@
             "category": "2nd phase (X OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/Provas_OBB/X_OBB_2afase.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -832,7 +832,7 @@
             "category": "2nd phase (IX OBB)",
             "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/Provas_OBB/IX_OBB_2afase.pdf",
             "majorCategory": "Theory",
-            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+            "note": "In Portuguese. Edition inferred from the roman numeral (XVIII = 2022)."
           }
         ],
         "problems": []
@@ -844,7 +844,7 @@
     "name": "British Biology Olympiad",
     "shortName": "BBO",
     "website": "https://ukbiologycompetitions.org/",
-    "desc": "The British Biology Olympiad (BBO) is run by United Kingdom Biology Competitions (UKBC) for students in their final year of pre-university education. Papers are bespoke each year and mark schemes are not published. The papers are copies of the official UKBC-hosted PDFs. Files on this page are stamped mirror copies of papers published by the organisers (source: https://ukbiologycompetitions.org/); all rights remain with the original organisers.",
+    "desc": "The UK's national biology olympiad, set by UK Biology Competitions (UKBC) for students in their final year before university. Archived here are the papers for 2019–2024, each as one combined Paper 1 and 2; the organiser does not publish mark schemes.",
     "summary": "UK national biology olympiad for final-year pre-university students, run by UK Biology Competitions.",
     "icon": "🇬🇧",
     "tag": "National",
@@ -935,7 +935,7 @@
     "name": "Estonian Biology Olympiad",
     "shortName": "EBO",
     "website": "https://teaduskool.ut.ee/",
-    "desc": "The Estonian Schools Biology Olympiad is organised by the University of Tartu Science School in three rounds. Only gymnasium (senior) final-round theory questionnaires that are published on the official site are linked here. The year is the end of the school year. Files on this page are stamped mirror copies of papers published by the organisers (source: https://teaduskool.ut.ee/); all rights remain with the original organisers.",
+    "desc": "Estonia's school biology olympiad, run by the University of Tartu Science School in three rounds. Archived here are the final-round theory questionnaires for gymnasium (senior secondary) students for 2006–2008, 2010, 2013, 2015 and 2018, in Estonian, with questionnaire B for 2015 and 2018 and a Russian version for 2015; each year is the end of the school year.",
     "summary": "Estonian school biology olympiad run by the University of Tartu Science School; gymnasium final-round theory papers.",
     "icon": "🇪🇪",
     "tag": "National",
@@ -949,7 +949,10 @@
             "category": "Final round – gymnasium theory (57th olympiad, questionnaire A)",
             "link": "/boxiv/ebo/2018/final_round_gymnasium_theory_57th_olympiad_questionnaire_a.pdf",
             "additionalFiles": [
-              "/boxiv/ebo/2018/final_round_gymnasium_theory_57th_olympiad_questionnaire_a_extra1.pdf"
+              {
+                "label": "Questionnaire B",
+                "url": "/boxiv/ebo/2018/final_round_gymnasium_theory_57th_olympiad_questionnaire_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students. Questionnaire B is attached as an additional file."
@@ -965,8 +968,14 @@
             "category": "Final round – gymnasium theory (54th olympiad, questionnaire A)",
             "link": "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a.pdf",
             "additionalFiles": [
-              "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra1.pdf",
-              "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra2.pdf"
+              {
+                "label": "Questionnaire B",
+                "url": "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra1.pdf"
+              },
+              {
+                "label": "Questionnaire B (Russian)",
+                "url": "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra2.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students. Questionnaire B and its Russian-language version are attached as additional files."
@@ -1046,7 +1055,7 @@
     "name": "German Biology Olympiad (IBO selection)",
     "shortName": "BiologieOlympiade",
     "website": "https://www.scienceolympiaden.de/ibo",
-    "desc": "The BiologieOlympiade is Germany's four-round selection for the International Biology Olympiad, organised by the Leibniz Institute IPN in Kiel. Round 1 is a take-home task sheet; later rounds are held at IPN Kiel. Only Round 1 task sheets are linked here, in German, from the official ScienceOlympiaden site. The year is the IBO year the selection leads to. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.scienceolympiaden.de/ibo); all rights remain with the original organisers.",
+    "desc": "Germany's four-round selection for the IBO, run by IPN Kiel. Archived here are the Round 1 take-home task sheets for 2018 and 2022–2027 and the Round 2 school exam (November 2016) for 2017, all in German; each year is the IBO year the selection leads to.",
     "summary": "German national selection for the IBO, run by IPN Kiel. Round 1 is a take-home task sheet (in German).",
     "icon": "🇩🇪",
     "tag": "National",
@@ -1163,7 +1172,7 @@
     "name": "Indian National Biology Olympiad",
     "shortName": "INBO",
     "website": "https://olympiads.hbcse.tifr.res.in/",
-    "desc": "The Indian National Biology Olympiad (INBO) is a national-level theory examination administered by HBCSE-TIFR as part of India's multi-stage biology olympiad selection process, which eventually leads to the International Biology Olympiad (IBO). This archive contains publicly shared question papers, solutions, and answer booklets from past INBO editions.\n",
+    "desc": "India's national biology olympiad round: a theory paper set by HBCSE-TIFR, whose top scorers go on to the camp that selects the IBO team. Archived here are the papers for 2005 and 2009–2026, with solutions for every year from 2009, answer booklets for 2024 and 2025, and the Hindi version of the paper from 2019. In 2021 and 2022 the paper was labelled IOQB (Indian Olympiad Qualifier in Biology) Part II.",
     "summary": "National-level biology olympiad exam in India's science olympiad selection pipeline.",
     "icon": "🇮🇳",
     "tag": "National",
@@ -1179,7 +1188,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2026/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2026/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2026/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1196,7 +1208,10 @@
             "solutionLink": "/boxiv/inbo/2025/th_sol.pdf",
             "answerSheet": "/boxiv/inbo/2025/th_ans.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2025/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2025/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1213,7 +1228,10 @@
             "solutionLink": "/boxiv/inbo/2024/th_sol.pdf",
             "answerSheet": "/boxiv/inbo/2024/th_ans.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2024/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2024/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1229,7 +1247,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2023/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2023/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2023/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1245,7 +1266,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2022/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2022/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2022/th_hi.pdf"
+              }
             ],
             "note": "This year's national-level biology exam files are labeled 'IOQB (Indian Olympiad Qualifier in Biology) Part II' rather than 'INBO'; included here as this year's INBO-equivalent national exam."
           }
@@ -1262,7 +1286,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2021/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2021/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2021/th_hi.pdf"
+              }
             ],
             "note": "This year's national-level biology exam files are labeled 'IOQB (Indian Olympiad Qualifier in Biology) Part II' rather than 'INBO'; included here as this year's INBO-equivalent national exam."
           }
@@ -1279,7 +1306,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2020/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2020/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2020/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1295,7 +1325,10 @@
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/inbo/2019/th_sol.pdf",
             "additionalFiles": [
-              "/boxiv/inbo/2019/th_hi.pdf"
+              {
+                "label": "Hindi paper",
+                "url": "/boxiv/inbo/2019/th_hi.pdf"
+              }
             ]
           }
         ],
@@ -1450,7 +1483,7 @@
     "name": "International Biology Olympiad",
     "shortName": "IBO",
     "website": "https://www.ibo-info.org/",
-    "desc": "The International Biology Olympiad (IBO) is a global competition for pre-university students under the age of 20, held annually since 1990. It features theoretical and practical exam components, with practicals often split across several biology sub-disciplines (biochemistry, molecular biology, plant and animal anatomy, ecology, bioinformatics, and more). This archive contains publicly shared problem and solution PDFs from past IBO editions, sourced from the official IBO archive.\n",
+    "desc": "The International Biology Olympiad: the yearly world final for pre-university students under 20, held since 1990. Archived here is every edition from 1990 to 2023 with its theory exam, practical exams for most years from 1992 (often several lab tasks per year), and the official solutions for 1990, 1995, 2003–2012 and 2014–2021.",
     "summary": "International biology olympiad for pre-university students, featuring theoretical and practical exam rounds.",
     "icon": "🌎",
     "tag": "International",
@@ -1790,7 +1823,10 @@
             "link": "/boxiv/ibo/2015/th_a.pdf",
             "solutionLink": "/boxiv/ibo/2015/th_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/ibo/2015/th_sol_key.pdf"
+              {
+                "label": "Solution key",
+                "url": "/boxiv/ibo/2015/th_sol_key.pdf"
+              }
             ],
             "majorCategory": "Theory"
           },
@@ -2081,8 +2117,14 @@
             "category": "Theoretical Exam",
             "link": "/boxiv/ibo/2003/th.pdf",
             "additionalFiles": [
-              "/boxiv/ibo/2003/th_a_sol.pdf",
-              "/boxiv/ibo/2003/th_b_sol.pdf"
+              {
+                "label": "Theory A solutions",
+                "url": "/boxiv/ibo/2003/th_a_sol.pdf"
+              },
+              {
+                "label": "Theory B solutions",
+                "url": "/boxiv/ibo/2003/th_b_sol.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Question paper combined for versions A/B; solutions published separately per version."
@@ -2336,7 +2378,7 @@
     "name": "Norwegian Biology Olympiad",
     "shortName": "Biologiolympiaden",
     "website": "https://www.mn.uio.no/ibv/om/biologi-ol/",
-    "desc": "Biologiolympiaden is Norway's national biology olympiad, organised by the Department of Biosciences at the University of Oslo. Round 1 tasks and answer keys (oppgaver og fasit) are published for each school year. The year is the end of the school year (2025-26 is listed as 2026). Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.mn.uio.no/ibv/om/biologi-ol/); all rights remain with the original organisers.",
+    "desc": "Round 1 of Norway's national biology olympiad, run by the Department of Biosciences at the University of Oslo. Archived here are the Round 1 tasks for the school years 2015–16 to 2026–27 (listed under 2016–2027), in Norwegian, with answer keys for every year except 2025.",
     "summary": "Norway's national biology olympiad, run from the University of Oslo; Round 1 tasks and answer keys (in Norwegian).",
     "icon": "🇳🇴",
     "tag": "National",
@@ -2516,7 +2558,7 @@
     "name": "Romanian National Biology Olympiad",
     "shortName": "ONB-RO",
     "website": "https://www.edu.ro/",
-    "desc": "The Olimpiada Națională de Biologie is organised by the Romanian Ministry of Education. The national-stage subject sheets and marking schemes (barem) here are copies of files republished by the Edupedu and HotNews news sites, because the ministry's own copies were not found. All papers are in Romanian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.edu.ro/); all rights remain with the original organisers.",
+    "desc": "Romania's national biology olympiad, run by the Ministry of Education. Archived here are national-stage papers in Romanian: grade XII theory for 2015, 2023 and 2026, and theory and practical for all four grades for 2024, with marking schemes for 2024 and 2026.",
     "summary": "Romania's national biology olympiad (Olimpiada Națională de Biologie), national stage subjects and marking schemes (in Romanian).",
     "icon": "🇷🇴",
     "tag": "National",
@@ -2632,7 +2674,7 @@
     "name": "South African National Science Olympiad (Life Sciences)",
     "shortName": "NSO Life Sciences",
     "website": "https://www.saasta.ac.za/",
-    "desc": "The National Science Olympiad is run by the South African Agency for Science and Technology Advancement (SAASTA) of the NRF. Its Life Sciences paper is multiple choice. Files on this page are copies of the question papers, solutions and memoranda published on the SAASTA site. Papers for 2011-2017 are listed on an older SAASTA host that is no longer reachable and are not included. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.saasta.ac.za/); all rights remain with the original organisers.",
+    "desc": "The Life Sciences paper of South Africa's National Science Olympiad, a multiple-choice exam for grades 10–11 run by SAASTA (NRF). Archived here are the papers for 2021–2025 in English and Afrikaans, with solutions for 2021, 2023 and 2024 and a memorandum for 2023 and 2024, plus the 2019 memorandum.",
     "summary": "Life Sciences paper of the NRF-SAASTA National Science Olympiad for grades 10-11, in English and Afrikaans.",
     "icon": "🇿🇦",
     "tag": "National",
@@ -2666,7 +2708,10 @@
             "link": "/boxiv/nso-za/2024/english.pdf",
             "solutionLink": "/boxiv/nso-za/2024/english_sol.pdf",
             "additionalFiles": [
-              "/boxiv/nso-za/2024/english_extra1.pdf"
+              {
+                "label": "Memorandum",
+                "url": "/boxiv/nso-za/2024/english_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Solutions (Q1-100) is the main solutions file; the memorandum is attached as an additional file."
@@ -2689,7 +2734,10 @@
             "link": "/boxiv/nso-za/2023/english.pdf",
             "solutionLink": "/boxiv/nso-za/2023/english_sol.pdf",
             "additionalFiles": [
-              "/boxiv/nso-za/2023/english_extra1.pdf"
+              {
+                "label": "Memorandum",
+                "url": "/boxiv/nso-za/2023/english_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "The memorandum is attached as an additional file."
@@ -2763,7 +2811,7 @@
     "name": "Sri Lankan Biology Olympiad",
     "shortName": "SLBO",
     "website": "https://www.iobsl.org/",
-    "desc": "The Sri Lankan Biology Olympiad (SLBO) is organised by the Institute of Biology, Sri Lanka and selects the national team for the International Biology Olympiad. Each year's paper is published in Sinhala, Tamil and English with a marking scheme. Files on this page are copies of the iobsl.org past-paper archive. Practice 'model papers' published for 2008 and 2009 are not included. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.iobsl.org/); all rights remain with the original organisers.",
+    "desc": "Sri Lanka's national biology olympiad, run by the Institute of Biology, Sri Lanka, which selects the national IBO team. Archived here are the papers for every year from 2008 to 2026 in Sinhala, Tamil and English (no English for 2008, 2009 and 2023), with marking schemes for most years and answer sheets for 2010, 2017, 2019 and 2020; the 2025 and 2026 English papers include the marking scheme. Practice model papers are left out.",
     "summary": "Sri Lanka's national biology olympiad, run by the Institute of Biology Sri Lanka; papers in Sinhala, Tamil and English.",
     "icon": "🇱🇰",
     "tag": "National",
@@ -2955,7 +3003,10 @@
             "solutionLink": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_sol.pdf",
             "answerSheet": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_ans.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2019/tamil_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2019/tamil_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme and answer sheet language are not stated on the organiser's page."
@@ -2980,7 +3031,10 @@
             "link": "/boxiv/sl-bo/2018/sinhala_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2018/sinhala_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2018/sinhala_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -2990,7 +3044,10 @@
             "link": "/boxiv/sl-bo/2018/tamil_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2018/tamil_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2018/tamil_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3000,7 +3057,10 @@
             "link": "/boxiv/sl-bo/2018/english_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2018/english_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2018/english_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3048,7 +3108,10 @@
             "link": "/boxiv/sl-bo/2016/sinhala_part_a_mcq.pdf",
             "solutionLink": "/boxiv/sl-bo/2016/sinhala_part_a_mcq_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2016/sinhala_part_a_mcq_extra1.pdf"
+              {
+                "label": "Part B (short answers)",
+                "url": "/boxiv/sl-bo/2016/sinhala_part_a_mcq_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3079,7 +3142,10 @@
             "link": "/boxiv/sl-bo/2015/sinhala_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2015/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2015/sinhala_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2015/sinhala_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3096,7 +3162,10 @@
             "link": "/boxiv/sl-bo/2015/english_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2015/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2015/english_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2015/english_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3113,7 +3182,10 @@
             "link": "/boxiv/sl-bo/2014/sinhala_paper_1.pdf",
             "solutionLink": "/boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2014/sinhala_paper_1_extra1.pdf"
+              {
+                "label": "Paper 2",
+                "url": "/boxiv/sl-bo/2014/sinhala_paper_1_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Paper 2 is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3123,10 +3195,22 @@
             "link": "/boxiv/sl-bo/2014/tamil_pages_1_2.pdf",
             "solutionLink": "/boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra1.pdf",
-              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra2.pdf",
-              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra3.pdf",
-              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra4.pdf"
+              {
+                "label": "Pages 3–5",
+                "url": "/boxiv/sl-bo/2014/tamil_pages_1_2_extra1.pdf"
+              },
+              {
+                "label": "Pages 6–9",
+                "url": "/boxiv/sl-bo/2014/tamil_pages_1_2_extra2.pdf"
+              },
+              {
+                "label": "Pages 10–15",
+                "url": "/boxiv/sl-bo/2014/tamil_pages_1_2_extra3.pdf"
+              },
+              {
+                "label": "Pages 16–17",
+                "url": "/boxiv/sl-bo/2014/tamil_pages_1_2_extra4.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "The Tamil paper is published in five page-range files; the remaining four are attached as additional files. Marking scheme language is not stated on the organiser's page."
@@ -3150,7 +3234,10 @@
             "link": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq.pdf",
             "solutionLink": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf"
+              {
+                "label": "Paper 2",
+                "url": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Paper 2 (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3209,7 +3296,10 @@
             "link": "/boxiv/sl-bo/2011/sinhala_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2011/sinhala_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2011/sinhala_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3219,7 +3309,10 @@
             "link": "/boxiv/sl-bo/2011/tamil_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2011/tamil_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2011/tamil_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3229,7 +3322,10 @@
             "link": "/boxiv/sl-bo/2011/english_part_a.pdf",
             "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2011/english_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2011/english_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
@@ -3252,7 +3348,10 @@
             "link": "/boxiv/sl-bo/2010/tamil_part_a.pdf",
             "answerSheet": "/boxiv/sl-bo/2010/tamil_part_a_ans.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2010/tamil_part_a_extra1.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2010/tamil_part_a_extra1.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B is attached as an additional file."
@@ -3296,8 +3395,14 @@
             "link": "/boxiv/sl-bo/2008/sinhala_part_a_mcq.pdf",
             "solutionLink": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra1.pdf",
-              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra1.pdf"
+              },
+              {
+                "label": "Part B marking scheme",
+                "url": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B paper and Part B marking scheme are attached as additional files."
@@ -3307,8 +3412,14 @@
             "link": "/boxiv/sl-bo/2008/tamil_part_a_mcq.pdf",
             "solutionLink": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf",
             "additionalFiles": [
-              "/boxiv/sl-bo/2008/tamil_part_a_mcq_extra1.pdf",
-              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+              {
+                "label": "Part B",
+                "url": "/boxiv/sl-bo/2008/tamil_part_a_mcq_extra1.pdf"
+              },
+              {
+                "label": "Part B marking scheme",
+                "url": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+              }
             ],
             "majorCategory": "Theory",
             "note": "Part B paper and Part B marking scheme are attached as additional files."
@@ -3323,7 +3434,7 @@
     "name": "Turkish National Biology Olympiad (TÜBİTAK)",
     "shortName": "TÜBİTAK Biology",
     "website": "https://bilimolimpiyatlari.tubitak.gov.tr/",
-    "desc": "The Ulusal Biyoloji Olimpiyatı (from 2020 part of the Bilim Olimpiyatları) is run by TÜBİTAK's science olympiad programme. The papers are copies of first- and second-stage question booklets from the official site. File names on that site are random codes, so each file was opened and labelled from its own header. Files on this page are stamped mirror copies of papers published by the organisers (source: https://bilimolimpiyatlari.tubitak.gov.tr/); all rights remain with the original organisers.",
+    "desc": "Turkey's national biology olympiad, run by TÜBİTAK in a first and a second stage. Archived here are the question booklets (in Turkish) for the second stage in 2018, 2019 and 2021–2024 and for the first stage in 2019 and 2021–2024; the 2019 first-stage booklet opens with its answer keys, and 2021 has two second-stage papers.",
     "summary": "Turkey's national biology olympiad run by TÜBİTAK; first- and second-stage exam booklets (in Turkish).",
     "icon": "🇹🇷",
     "tag": "National",
@@ -3450,7 +3561,7 @@
     "name": "University of Toronto National Biology Competition",
     "shortName": "NBC",
     "website": "https://biocomp.utoronto.ca/",
-    "desc": "The University of Toronto National Biology Competition (NBC) is a multiple-choice biology exam for secondary students, held since 1995. Beginning in 2003 it served as the qualifying exam for the Canadian Biology Olympiad Training Camp. Links on this page go to the exams and answer keys published on the official NBC website. Files on this page are stamped mirror copies of papers published by the organisers (source: https://biocomp.utoronto.ca/); all rights remain with the original organisers.",
+    "desc": "A multiple-choice exam for Canadian secondary students, run by the University of Toronto since 1995 and, from 2003, the qualifier for the Canadian Biology Olympiad training camp. Archived here are the exams for 2015–2019 and 2024–2026, each with its answer key; the organiser has no papers for 2020–2023.",
     "summary": "Canadian national biology exam run by the University of Toronto; historically the qualifier for the Canadian Biology Olympiad.",
     "icon": "🇨🇦",
     "tag": "National",

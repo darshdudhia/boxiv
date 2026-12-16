@@ -4,7 +4,8 @@ papers:
   link: /boxiv/sl-bo/2016/sinhala_part_a_mcq.pdf
   solutionLink: /boxiv/sl-bo/2016/sinhala_part_a_mcq_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2016/sinhala_part_a_mcq_extra1.pdf
+  - label: Part B (short answers)
+    url: /boxiv/sl-bo/2016/sinhala_part_a_mcq_extra1.pdf
   majorCategory: Theory
   note: Part B (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's
     page.

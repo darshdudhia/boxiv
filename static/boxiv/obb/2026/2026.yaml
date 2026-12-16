@@ -1,19 +1,16 @@
 name: OBB 2026
 papers:
 - category: 1st phase (XXII OBB)
-  link: https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/1fase_XXII%20OBB%20-%20fonte-18.pdf
+  link: /boxiv/obb/2026/1st_phase_xxii_obb.pdf
   majorCategory: Theory
-  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
-    checks, so the link was confirmed through search results instead.
+  note: In Portuguese. Edition inferred from the roman numeral (XVIII = 2022).
 - category: 2nd phase (XXII OBB)
-  link: https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/2fase_XXII%20OBB.pdf
+  link: /boxiv/obb/2026/2nd_phase_xxii_obb.pdf
   majorCategory: Theory
-  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
-    checks, so the link was confirmed through search results instead.
+  note: In Portuguese. Edition inferred from the roman numeral (XVIII = 2022).
 - category: 3rd phase final answer key (XXII OBB)
-  solutionLink: https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/gabarito-definitivo-prova-fase-3.pdf
+  solutionLink: /boxiv/obb/2026/3rd_phase_final_answer_key_xxii_obb_sol.pdf
   majorCategory: Theory
-  note: Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral
-    (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results
-    instead.
+  note: Only the final answer key (gabarito definitivo) is included. In Portuguese. Edition inferred from the roman numeral
+    (XVIII = 2022).
 problems: []

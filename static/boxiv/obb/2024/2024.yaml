@@ -1,8 +1,7 @@
 name: OBB 2024
 papers:
 - category: 2nd phase B with commented final answer key (XX OBB)
-  link: https://olimpiadasdebiologia.butantan.gov.br/assets/fase%202B_XX%20OBB_com%20gabarito%20definitivo%20comentado.pdf
+  link: /boxiv/obb/2024/2nd_phase_b_with_commented_final_answer_key_xx_obb.pdf
   majorCategory: Theory
-  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
-    checks, so the link was confirmed through search results instead.
+  note: In Portuguese. Edition inferred from the roman numeral (XVIII = 2022).
 problems: []

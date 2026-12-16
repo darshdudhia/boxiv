@@ -2,6 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 
+/** An extra file: either a bare URL (label taken from the filename) or an explicit label. */
+export type ExtraFile = string | { label: string; url: string };
+
 export interface Problem {
 	id: string;
 	number: string;
@@ -15,7 +18,7 @@ export interface Problem {
 	gradingScheme?: string | undefined;
 	results?: string | undefined;
 	instructions?: string | undefined;
-	additionalFiles?: string[] | undefined;
+	additionalFiles?: ExtraFile[] | undefined;
 }
 
 export interface Paper {
@@ -26,7 +29,7 @@ export interface Paper {
 	gradingScheme?: string;
 	results?: string;
 	instructions?: string;
-	additionalFiles?: string[];
+	additionalFiles?: ExtraFile[];
 	examDuration?: number;
 	scores?: number[][];
 	n?: number;
@@ -95,7 +98,7 @@ interface ProblemYaml {
 	gradingScheme?: string;
 	results?: string;
 	instructions?: string;
-	additionalFiles?: string[];
+	additionalFiles?: ExtraFile[];
 }
 
 interface PaperYaml {
@@ -106,7 +109,7 @@ interface PaperYaml {
 	gradingScheme?: string;
 	results?: string;
 	instructions?: string;
-	additionalFiles?: string[];
+	additionalFiles?: ExtraFile[];
 	examDuration?: number;
 	scores?: number[][];
 	n?: number;

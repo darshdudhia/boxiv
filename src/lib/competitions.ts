@@ -1,5 +1,8 @@
 import rawData from './pregen/competitions-data.json';
 
+/** An extra file: either a bare URL (label taken from the filename) or an explicit label. */
+export type ExtraFile = string | { label: string; url: string };
+
 export interface Problem {
 	id: string;
 	number: string;
@@ -13,7 +16,7 @@ export interface Problem {
 	gradingScheme?: string | undefined;
 	results?: string | undefined;
 	instructions?: string | undefined;
-	additionalFiles?: string[] | undefined;
+	additionalFiles?: ExtraFile[] | undefined;
 }
 
 export interface Paper {
@@ -24,7 +27,7 @@ export interface Paper {
 	gradingScheme?: string;
 	results?: string;
 	instructions?: string;
-	additionalFiles?: string[];
+	additionalFiles?: ExtraFile[];
 	examDuration?: number;
 	scores?: number[][];
 	n?: number;
@@ -174,6 +177,14 @@ export interface SearchItem {
 	searchText: string;
 }
 
+/** Normalise an extra file to { label, url }, prettifying the filename when no label is given. */
+export function extraFileEntry(f: ExtraFile): { label: string; url: string } {
+	if (typeof f !== 'string') return f;
+	const raw = decodeURIComponent(f.split('/').pop() ?? 'File').replace(/\.[a-z0-9]+$/i, '');
+	const label = raw.replace(/[_-]+/g, ' ').trim();
+	return { label: label.charAt(0).toUpperCase() + label.slice(1), url: f };
+}
+
 /** Flatten a problem's resource links into labelled file entries. */
 function problemFiles(problem: Problem): { label: string; url: string }[] {
 	const entries: [string, string | undefined][] = [
@@ -187,8 +198,8 @@ function problemFiles(problem: Problem): { label: string; url: string }[] {
 	const files = entries
 		.filter((e): e is [string, string] => Boolean(e[1]))
 		.map(([label, url]) => ({ label, url }));
-	for (const url of problem.additionalFiles ?? []) {
-		files.push({ label: url.split('/').pop() ?? 'File', url });
+	for (const f of problem.additionalFiles ?? []) {
+		files.push(extraFileEntry(f));
 	}
 	return files;
 }
@@ -206,8 +217,8 @@ function paperFiles(paper: Paper): { label: string; url: string }[] {
 	const files = entries
 		.filter((e): e is [string, string] => Boolean(e[1]))
 		.map(([label, url]) => ({ label, url }));
-	for (const url of paper.additionalFiles ?? []) {
-		files.push({ label: url.split('/').pop() ?? 'File', url });
+	for (const f of paper.additionalFiles ?? []) {
+		files.push(extraFileEntry(f));
 	}
 	return files;
 }

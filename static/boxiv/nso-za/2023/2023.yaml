@@ -4,7 +4,8 @@ papers:
   link: /boxiv/nso-za/2023/english.pdf
   solutionLink: /boxiv/nso-za/2023/english_sol.pdf
   additionalFiles:
-  - /boxiv/nso-za/2023/english_extra1.pdf
+  - label: Memorandum
+    url: /boxiv/nso-za/2023/english_extra1.pdf
   majorCategory: Theory
   note: The memorandum is attached as an additional file.
 - category: Afrikaans

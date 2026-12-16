@@ -4,7 +4,8 @@ papers:
   link: /boxiv/sl-bo/2013/sinhala_paper_1_mcq.pdf
   solutionLink: /boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf
   additionalFiles:
-  - /boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf
+  - label: Paper 2
+    url: /boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf
   majorCategory: Theory
   note: Paper 2 (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's
     page.

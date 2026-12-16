@@ -1,8 +1,7 @@
 name: OBB 2013
 papers:
 - category: 2nd phase (IX OBB)
-  link: https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/Provas_OBB/IX_OBB_2afase.pdf
+  link: /boxiv/obb/2013/2nd_phase_ix_obb.pdf
   majorCategory: Theory
-  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
-    checks, so the link was confirmed through search results instead.
+  note: In Portuguese. Edition inferred from the roman numeral (XVIII = 2022).
 problems: []

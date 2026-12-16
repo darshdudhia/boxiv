@@ -1,6 +1,6 @@
 <script lang="ts">
 	const { olympiadId }: { olympiadId: string } = $props();
-	import { competitions } from '$lib/competitions';
+	import { competitions, extraFileEntry, type ExtraFile } from '$lib/competitions';
 	import SearchBar from '$lib/components/SearchBar.svelte';
 	import SearchEmptyState from '$lib/components/SearchEmptyState.svelte';
 	import { Switch } from '$lib/components/ui/switch/index.js';
@@ -99,10 +99,6 @@
 	// File extraction
 	// ---------------------------------------------------------------------------
 
-	function fileName(url: string): string {
-		return decodeURIComponent(url.split('/').pop() ?? 'File').replace(/\.[a-z0-9]+$/i, '');
-	}
-
 	function resourceFiles(src: {
 		link?: string;
 		solutionLink?: string;
@@ -110,7 +106,7 @@
 		answerSheet?: string;
 		instructions?: string;
 		results?: string;
-		additionalFiles?: string[];
+		additionalFiles?: ExtraFile[];
 	}): FileLink[] {
 		const out: FileLink[] = [];
 		if (src.link) out.push({ label: 'Problems', url: src.link, kind: 'problem' });
@@ -121,8 +117,10 @@
 		if (src.instructions)
 			out.push({ label: 'Instructions', url: src.instructions, kind: 'instructions' });
 		if (src.results) out.push({ label: 'Results', url: src.results, kind: 'results' });
-		for (const f of src.additionalFiles ?? [])
-			out.push({ label: fileName(f), url: f, kind: 'additional' });
+		for (const f of src.additionalFiles ?? []) {
+			const e = extraFileEntry(f);
+			out.push({ label: e.label, url: e.url, kind: 'additional' });
+		}
 		return out;
 	}
 
