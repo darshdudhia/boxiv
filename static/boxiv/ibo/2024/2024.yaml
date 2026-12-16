@@ -1,0 +1,31 @@
+name: 35th IBO 2024
+location: Astana, Kazakhstan
+
+papers:
+  - category: Practical Exam 1
+    name: Animal Anatomy and Physiology
+    link: /boxiv/ibo/2024/pr1.pdf
+    majorCategory: Practical
+
+  - category: Practical Exam 2
+    name: Biochemistry
+    link: /boxiv/ibo/2024/pr2.pdf
+    majorCategory: Practical
+
+  - category: Practical Exam 3
+    name: Molecular Biology
+    link: /boxiv/ibo/2024/pr3.pdf
+    majorCategory: Practical
+
+  - category: Practical Exam 4
+    name: Bioinformatics
+    link: /boxiv/ibo/2024/pr4.pdf
+    majorCategory: Practical
+
+  - category: Theory Exam 1
+    link: /boxiv/ibo/2024/th_a.pdf
+    majorCategory: Theory
+
+  - category: Theory Exam 2
+    link: /boxiv/ibo/2024/th_b.pdf
+    majorCategory: Theory

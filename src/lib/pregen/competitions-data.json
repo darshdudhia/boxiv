@@ -1483,12 +1483,54 @@
     "name": "International Biology Olympiad",
     "shortName": "IBO",
     "website": "https://www.ibo-info.org/",
-    "desc": "The International Biology Olympiad: the yearly world final for pre-university students under 20, held since 1990. Archived here is every edition from 1990 to 2023 with its theory exam, practical exams for most years from 1992 (often several lab tasks per year), and the official solutions for 1990, 1995, 2003–2012 and 2014–2021.",
+    "desc": "The International Biology Olympiad: the yearly world final for pre-university students under 20, held since 1990. Archived here is every edition from 1990 to 2024 with its theory exam, practical exams for most years from 1992 (often several lab tasks per year), and the official solutions for 1990, 1995, 2003–2012 and 2014–2021.",
     "summary": "International biology olympiad for pre-university students, featuring theoretical and practical exam rounds.",
     "icon": "🌎",
     "tag": "International",
     "url": "https://www.ibo-info.org/en/info/papers.html",
     "editions": [
+      {
+        "year": 2024,
+        "name": "35th IBO 2024",
+        "location": "Astana, Kazakhstan",
+        "papers": [
+          {
+            "category": "Practical Exam 1",
+            "name": "Animal Anatomy and Physiology",
+            "link": "/boxiv/ibo/2024/pr1.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Practical Exam 2",
+            "name": "Biochemistry",
+            "link": "/boxiv/ibo/2024/pr2.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Practical Exam 3",
+            "name": "Molecular Biology",
+            "link": "/boxiv/ibo/2024/pr3.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Practical Exam 4",
+            "name": "Bioinformatics",
+            "link": "/boxiv/ibo/2024/pr4.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Theory Exam 1",
+            "link": "/boxiv/ibo/2024/th_a.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Theory Exam 2",
+            "link": "/boxiv/ibo/2024/th_b.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
       {
         "year": 2023,
         "name": "34th IBO 2023",
