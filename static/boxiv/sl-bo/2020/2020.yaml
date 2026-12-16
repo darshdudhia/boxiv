@@ -1,0 +1,21 @@
+name: SLBO 2020
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2020/sinhala.pdf
+  solutionLink: /boxiv/sl-bo/2020/sinhala_sol.pdf
+  answerSheet: /boxiv/sl-bo/2020/sinhala_ans.pdf
+  majorCategory: Theory
+  note: Marking scheme and answer sheet language are not stated on the organiser's page.
+- category: Tamil
+  link: /boxiv/sl-bo/2020/tamil.pdf
+  solutionLink: /boxiv/sl-bo/2020/sinhala_sol.pdf
+  answerSheet: /boxiv/sl-bo/2020/sinhala_ans.pdf
+  majorCategory: Theory
+  note: Marking scheme and answer sheet language are not stated on the organiser's page.
+- category: English
+  link: /boxiv/sl-bo/2020/english.pdf
+  solutionLink: /boxiv/sl-bo/2020/sinhala_sol.pdf
+  answerSheet: /boxiv/sl-bo/2020/sinhala_ans.pdf
+  majorCategory: Theory
+  note: Marking scheme and answer sheet language are not stated on the organiser's page.
+problems: []

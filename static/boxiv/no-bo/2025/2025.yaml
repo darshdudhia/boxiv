@@ -1,0 +1,8 @@
+name: Biologiolympiaden 2025
+papers:
+- category: Round 1
+  link: /boxiv/no-bo/2025/round_1.pdf
+  majorCategory: Theory
+  note: The answer key (fasit) is listed on the organiser's page but its file returned HTTP 403 when checked, so it is not
+    linked. In Norwegian.
+problems: []

@@ -1,0 +1,13 @@
+name: NSO Life Sciences 2021
+papers:
+- category: English
+  link: /boxiv/nso-za/2021/english.pdf
+  solutionLink: /boxiv/nso-za/2021/english_sol.pdf
+  majorCategory: Theory
+  note: Solutions language is not stated on the organiser's page.
+- category: Afrikaans
+  link: /boxiv/nso-za/2021/afrikaans.pdf
+  solutionLink: /boxiv/nso-za/2021/english_sol.pdf
+  majorCategory: Theory
+  note: Solutions language is not stated on the organiser's page.
+problems: []

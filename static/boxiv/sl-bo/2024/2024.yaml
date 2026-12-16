@@ -1,0 +1,13 @@
+name: SLBO 2024
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2024/sinhala.pdf
+  majorCategory: Theory
+- category: Tamil
+  link: /boxiv/sl-bo/2024/tamil.pdf
+  majorCategory: Theory
+- category: English
+  link: /boxiv/sl-bo/2024/english.pdf
+  solutionLink: /boxiv/sl-bo/2024/english_sol.pdf
+  majorCategory: Theory
+problems: []

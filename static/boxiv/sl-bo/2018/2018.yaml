@@ -1,0 +1,24 @@
+name: SLBO 2018
+papers:
+- category: Sinhala (Part A)
+  link: /boxiv/sl-bo/2018/sinhala_part_a.pdf
+  solutionLink: /boxiv/sl-bo/2018/sinhala_part_a_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2018/sinhala_part_a_extra1.pdf
+  majorCategory: Theory
+  note: Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page.
+- category: Tamil (Part A)
+  link: /boxiv/sl-bo/2018/tamil_part_a.pdf
+  solutionLink: /boxiv/sl-bo/2018/sinhala_part_a_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2018/tamil_part_a_extra1.pdf
+  majorCategory: Theory
+  note: Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page.
+- category: English (Part A)
+  link: /boxiv/sl-bo/2018/english_part_a.pdf
+  solutionLink: /boxiv/sl-bo/2018/sinhala_part_a_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2018/english_part_a_extra1.pdf
+  majorCategory: Theory
+  note: Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page.
+problems: []

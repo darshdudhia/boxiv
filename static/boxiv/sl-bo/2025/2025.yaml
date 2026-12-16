@@ -1,0 +1,13 @@
+name: SLBO 2025
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2025/sinhala.pdf
+  majorCategory: Theory
+- category: Tamil
+  link: /boxiv/sl-bo/2025/tamil.pdf
+  majorCategory: Theory
+- category: English (paper with marking scheme)
+  link: /boxiv/sl-bo/2025/english_paper_with_marking_scheme.pdf
+  majorCategory: Theory
+  note: Single file containing the paper and its marking scheme.
+problems: []

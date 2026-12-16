@@ -1,0 +1,19 @@
+name: SLBO 2008
+papers:
+- category: Sinhala (Part A, MCQ)
+  link: /boxiv/sl-bo/2008/sinhala_part_a_mcq.pdf
+  solutionLink: /boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2008/sinhala_part_a_mcq_extra1.pdf
+  - /boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf
+  majorCategory: Theory
+  note: Part B paper and Part B marking scheme are attached as additional files.
+- category: Tamil (Part A, MCQ)
+  link: /boxiv/sl-bo/2008/tamil_part_a_mcq.pdf
+  solutionLink: /boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2008/tamil_part_a_mcq_extra1.pdf
+  - /boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf
+  majorCategory: Theory
+  note: Part B paper and Part B marking scheme are attached as additional files.
+problems: []

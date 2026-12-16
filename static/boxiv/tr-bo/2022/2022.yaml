@@ -1,0 +1,11 @@
+name: TÜBİTAK Biology 2022
+papers:
+- category: First stage (booklet A, 21 May 2022)
+  link: /boxiv/tr-bo/2022/first_stage_booklet_a_21_may_2022.pdf
+  majorCategory: Theory
+  note: In Turkish. This file appears to include worked solutions (CEVAP lines).
+- category: Second stage (booklet A, 20 Dec 2022)
+  link: /boxiv/tr-bo/2022/second_stage_booklet_a_20_dec_2022.pdf
+  majorCategory: Theory
+  note: In Turkish.
+problems: []

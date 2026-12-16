@@ -1,0 +1,14 @@
+name: OBB 2025
+papers:
+- category: 2nd phase (XXI OBB)
+  link: https://olimpiadasdebiologia.butantan.gov.br/assets/documentos/2025/prova-fase2-obb-18pt.pdf
+  majorCategory: Theory
+  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
+    checks, so the link was confirmed through search results instead.
+- category: 3rd phase final answer key (XXI OBB)
+  solutionLink: https://olimpiadasdebiologia.butantan.gov.br/assets/2025/fase3-gabarito-definitivo-0.pdf
+  majorCategory: Theory
+  note: Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral
+    (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results
+    instead.
+problems: []

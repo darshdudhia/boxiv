@@ -1,0 +1,13 @@
+name: OBB 2022
+papers:
+- category: 1st phase (XVIII OBB)
+  link: https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/XVIII_OBB_prova_1a_fase-site.pdf
+  majorCategory: Theory
+  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
+    checks, so the link was confirmed through search results instead.
+- category: 2nd phase A (XVIII OBB)
+  link: https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/Fase%202A_prova.pdf
+  majorCategory: Theory
+  note: In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated
+    checks, so the link was confirmed through search results instead.
+problems: []

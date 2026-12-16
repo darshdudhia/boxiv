@@ -1,0 +1,9 @@
+name: SLBO 2023
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2023/sinhala.pdf
+  majorCategory: Theory
+- category: Tamil
+  link: /boxiv/sl-bo/2023/tamil.pdf
+  majorCategory: Theory
+problems: []

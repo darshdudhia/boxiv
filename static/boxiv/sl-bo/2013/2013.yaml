@@ -1,0 +1,21 @@
+name: SLBO 2013
+papers:
+- category: Sinhala (Paper 1, MCQ)
+  link: /boxiv/sl-bo/2013/sinhala_paper_1_mcq.pdf
+  solutionLink: /boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf
+  majorCategory: Theory
+  note: Paper 2 (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's
+    page.
+- category: Tamil (Papers 1 and 2)
+  link: /boxiv/sl-bo/2013/tamil_papers_1_and_2.pdf
+  solutionLink: /boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf
+  majorCategory: Theory
+  note: Marking scheme language is not stated on the organiser's page.
+- category: English (Papers 1 and 2)
+  link: /boxiv/sl-bo/2013/english_papers_1_and_2.pdf
+  solutionLink: /boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf
+  majorCategory: Theory
+  note: Marking scheme language is not stated on the organiser's page.
+problems: []

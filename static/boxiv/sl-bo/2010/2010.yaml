@@ -1,0 +1,18 @@
+name: SLBO 2010
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2010/sinhala.pdf
+  answerSheet: /boxiv/sl-bo/2010/sinhala_ans.pdf
+  majorCategory: Theory
+- category: Tamil (Part A)
+  link: /boxiv/sl-bo/2010/tamil_part_a.pdf
+  answerSheet: /boxiv/sl-bo/2010/tamil_part_a_ans.pdf
+  additionalFiles:
+  - /boxiv/sl-bo/2010/tamil_part_a_extra1.pdf
+  majorCategory: Theory
+  note: Part B is attached as an additional file.
+- category: English
+  link: /boxiv/sl-bo/2010/english.pdf
+  answerSheet: /boxiv/sl-bo/2010/english_ans.pdf
+  majorCategory: Theory
+problems: []

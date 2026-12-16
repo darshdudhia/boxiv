@@ -1,0 +1,25 @@
+name: ВсОШ Biology 2023
+papers:
+- category: Grade 9 – Theory
+  link: /boxiv/vsosh-ru/2023/grade_9_theory.pdf
+  solutionLink: /boxiv/vsosh-ru/2023/grade_9_theory_sol.pdf
+  majorCategory: Theory
+- category: Grade 9 – Practical
+  link: /boxiv/vsosh-ru/2023/grade_9_practical.pdf
+  majorCategory: Practical
+- category: Grade 10 – Theory
+  link: /boxiv/vsosh-ru/2023/grade_10_theory.pdf
+  solutionLink: /boxiv/vsosh-ru/2023/grade_10_theory_sol.pdf
+  majorCategory: Theory
+- category: Grade 10 – Practical
+  link: /boxiv/vsosh-ru/2023/grade_10_practical.pdf
+  majorCategory: Practical
+- category: Grade 11 – Theory
+  link: /boxiv/vsosh-ru/2023/grade_11_theory.pdf
+  solutionLink: /boxiv/vsosh-ru/2023/grade_11_theory_sol.pdf
+  majorCategory: Theory
+- category: Grade 11 – Practical
+  link: /boxiv/vsosh-ru/2023/grade_11_practical.pdf
+  solutionLink: /boxiv/vsosh-ru/2023/grade_11_practical_sol.pdf
+  majorCategory: Practical
+problems: []

@@ -1,0 +1,15 @@
+name: TÜBİTAK Biology 2021
+papers:
+- category: First stage (booklet A, 3 Jul 2021)
+  link: /boxiv/tr-bo/2021/first_stage_booklet_a_3_jul_2021.pdf
+  majorCategory: Theory
+  note: In Turkish.
+- category: Second stage (booklet A)
+  link: /boxiv/tr-bo/2021/second_stage_booklet_a.pdf
+  majorCategory: Theory
+  note: In Turkish. Header reads '29. Ulusal Biyoloji Olimpiyatı - 2021 İkinci Aşama Sınavı'.
+- category: Second stage (booklet A, exam dated 8 Jan 2022)
+  link: /boxiv/tr-bo/2021/second_stage_booklet_a_exam_dated_8_jan_2022.pdf
+  majorCategory: Theory
+  note: In Turkish. Header reads 'İkinci Aşama Sınavı 2022'; the exam date is 8 Jan 2022.
+problems: []

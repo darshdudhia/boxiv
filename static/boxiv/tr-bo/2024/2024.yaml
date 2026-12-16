@@ -1,0 +1,11 @@
+name: TÜBİTAK Biology 2024
+papers:
+- category: First stage (student booklet)
+  link: /boxiv/tr-bo/2024/first_stage_student_booklet.pdf
+  majorCategory: Theory
+  note: In Turkish.
+- category: Second stage (booklet A, 19 Dec 2024)
+  link: /boxiv/tr-bo/2024/second_stage_booklet_a_19_dec_2024.pdf
+  majorCategory: Theory
+  note: In Turkish.
+problems: []

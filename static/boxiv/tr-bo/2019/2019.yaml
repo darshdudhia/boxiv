@@ -1,0 +1,11 @@
+name: TÜBİTAK Biology 2019
+papers:
+- category: First stage (booklet A with answer keys, 4 May 2019)
+  link: /boxiv/tr-bo/2019/first_stage_booklet_a_with_answer_keys_4_may_2019.pdf
+  majorCategory: Theory
+  note: In Turkish. The file opens with the answer keys for booklets A and B, followed by the question booklet.
+- category: Second stage (booklet A, 22 Dec 2019)
+  link: /boxiv/tr-bo/2019/second_stage_booklet_a_22_dec_2019.pdf
+  majorCategory: Theory
+  note: In Turkish.
+problems: []

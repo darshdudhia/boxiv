@@ -1,5 +1,405 @@
 [
   {
+    "id": "vsosh-ru",
+    "name": "All-Russian School Olympiad in Biology (final stage)",
+    "shortName": "ВсОШ Biology",
+    "website": "https://vos.olimpiada.ru/",
+    "desc": "The final stage of the All-Russian School Olympiad (ВсОШ) in biology is held each spring and selects Russia's IBO team. Tasks and solutions are published by the olympiad's official portal vos.olimpiada.ru. The year is the end of the school year (2024-25 is listed as 2025). The 2019-20 final stage was not held. All papers are in Russian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://vos.olimpiada.ru/); all rights remain with the original organisers.",
+    "summary": "Final stage of Russia's national school olympiad in biology, with theory and practical tours for grades 9, 10 and 11 (in Russian).",
+    "icon": "🇷🇺",
+    "tag": "National",
+    "url": "https://vos.olimpiada.ru/",
+    "editions": [
+      {
+        "year": 2026,
+        "name": "ВсОШ Biology 2026",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2026/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2026/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2026/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2026/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2026/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2026/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2026/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2026/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2026/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "ВсОШ Biology 2025",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2025/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2025/grade_9_practical.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_9_practical_sol.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2025/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2025/grade_10_practical.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_10_practical_sol.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2025/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2025/grade_11_practical.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2025/grade_11_practical_sol.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "ВсОШ Biology 2024",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2024/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2024/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2024/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2024/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2024/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2024/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2024/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2024/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2024/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "ВсОШ Biology 2023",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2023/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2023/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2023/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2023/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2023/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2023/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2023/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2023/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2023/grade_11_practical.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2023/grade_11_practical_sol.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "ВсОШ Biology 2022",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2022/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2022/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2022/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2022/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2022/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2022/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2022/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2022/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2022/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "ВсОШ Biology 2021",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2021/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2021/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2021/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2021/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2021/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2021/grade_10_practical.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2021/grade_10_practical_sol.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2021/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2021/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2021/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "ВсОШ Biology 2019",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2019/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2019/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2019/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Theory",
+            "link": "/boxiv/vsosh-ru/2019/grade_10_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2019/grade_10_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2019/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Theory",
+            "link": "/boxiv/vsosh-ru/2019/grade_11_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2019/grade_11_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2019/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "ВсОШ Biology 2018",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2018/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2018/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2018/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2018/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2018/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grades 10–11 – Theory",
+            "link": "/boxiv/vsosh-ru/2018/grades_1011_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2018/grades_1011_theory_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2017,
+        "name": "ВсОШ Biology 2017",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2017/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2017/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2017/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2017/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2017/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grades 10–11 – Theory",
+            "link": "/boxiv/vsosh-ru/2017/grades_1011_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2017/grades_1011_theory_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2016,
+        "name": "ВсОШ Biology 2016",
+        "papers": [
+          {
+            "category": "Grade 9 – Theory",
+            "link": "/boxiv/vsosh-ru/2016/grade_9_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2016/grade_9_theory_sol.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Grade 9 – Practical",
+            "link": "/boxiv/vsosh-ru/2016/grade_9_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 10 – Practical",
+            "link": "/boxiv/vsosh-ru/2016/grade_10_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grade 11 – Practical",
+            "link": "/boxiv/vsosh-ru/2016/grade_11_practical.pdf",
+            "majorCategory": "Practical"
+          },
+          {
+            "category": "Grades 10–11 – Theory",
+            "link": "/boxiv/vsosh-ru/2016/grades_1011_theory.pdf",
+            "solutionLink": "/boxiv/vsosh-ru/2016/grades_1011_theory_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
     "id": "abo",
     "name": "Australian Biology Olympiad",
     "shortName": "ABO",
@@ -253,6 +653,505 @@
             "link": "/boxiv/abo/2007/th.pdf",
             "majorCategory": "Theory",
             "solutionLink": "/boxiv/abo/2007/th_sol.pdf"
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "by-bo",
+    "name": "Belarus Republican Biology Olympiad",
+    "shortName": "BY Biology",
+    "website": "https://adu.by/",
+    "desc": "The Republican Olympiad in Biology is organised by the Belarusian education authorities. Only a few theory tasks that are published on adu.by are linked here, so the archive has large gaps. All papers are in Russian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://adu.by/); all rights remain with the original organisers.",
+    "summary": "Belarus's republican school olympiad in biology; selected stage tasks (in Russian).",
+    "icon": "🇧🇾",
+    "tag": "National",
+    "url": "https://adu.by/",
+    "editions": [
+      {
+        "year": 2025,
+        "name": "BY Biology 2025",
+        "papers": [
+          {
+            "category": "Grade 11 – Theory round 1 (variant 1), final stage",
+            "link": "/boxiv/by-bo/2025/grade_11_theory_round_1_variant_1_final_stage.pdf",
+            "majorCategory": "Theory",
+            "note": "In Russian. Final stage of the Republican Olympiad, 2024/25."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "BY Biology 2024",
+        "papers": [
+          {
+            "category": "Grade 10 – Theory round 1 (variant 1), stage 3",
+            "link": "/boxiv/by-bo/2024/grade_10_theory_round_1_variant_1_stage_3.pdf",
+            "majorCategory": "Theory",
+            "note": "In Russian. Third stage of the Republican Olympiad, 2023/24."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "BY Biology 2023",
+        "papers": [
+          {
+            "category": "Grade 11 – Theory round 1 (variant 2), stage 3",
+            "link": "/boxiv/by-bo/2023/grade_11_theory_round_1_variant_2_stage_3.pdf",
+            "majorCategory": "Theory",
+            "note": "In Russian. Third stage of the Republican Olympiad, 2022/23."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "BY Biology 2022",
+        "papers": [
+          {
+            "category": "Grade 11 – Theory round 1 (variant 1), stage 3",
+            "link": "/boxiv/by-bo/2022/grade_11_theory_round_1_variant_1_stage_3.pdf",
+            "majorCategory": "Theory",
+            "note": "In Russian. Third stage of the Republican Olympiad, 2021/22."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "obb",
+    "name": "Brazilian Biology Olympiad (OBB)",
+    "shortName": "OBB",
+    "website": "https://olimpiadasdebiologia.butantan.gov.br/",
+    "desc": "The Olimpíada Brasileira de Biologia (OBB) is organised by Instituto Butantan in several phases. Only the phase papers and answer keys whose files could be confirmed are linked here; earlier editions exist on the organiser's site but their file addresses were not confirmed. All papers are in Portuguese.",
+    "summary": "Olimpíada Brasileira de Biologia, run by Instituto Butantan; selected phase papers and answer keys (in Portuguese).",
+    "icon": "🇧🇷",
+    "tag": "National",
+    "url": "https://olimpiadasdebiologia.butantan.gov.br/",
+    "editions": [
+      {
+        "year": 2026,
+        "name": "OBB 2026",
+        "papers": [
+          {
+            "category": "1st phase (XXII OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/1fase_XXII%20OBB%20-%20fonte-18.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          },
+          {
+            "category": "2nd phase (XXII OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/2fase_XXII%20OBB.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          },
+          {
+            "category": "3rd phase final answer key (XXII OBB)",
+            "solutionLink": "https://olimpiadasdebiologia.butantan.gov.br/assets/2026/OBB/gabarito-definitivo-prova-fase-3.pdf",
+            "majorCategory": "Theory",
+            "note": "Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "OBB 2025",
+        "papers": [
+          {
+            "category": "2nd phase (XXI OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/documentos/2025/prova-fase2-obb-18pt.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          },
+          {
+            "category": "3rd phase final answer key (XXI OBB)",
+            "solutionLink": "https://olimpiadasdebiologia.butantan.gov.br/assets/2025/fase3-gabarito-definitivo-0.pdf",
+            "majorCategory": "Theory",
+            "note": "Only the final answer key (gabarito definitivo) is linked. In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "OBB 2024",
+        "papers": [
+          {
+            "category": "2nd phase B with commented final answer key (XX OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/fase%202B_XX%20OBB_com%20gabarito%20definitivo%20comentado.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "OBB 2022",
+        "papers": [
+          {
+            "category": "1st phase (XVIII OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/XVIII_OBB_prova_1a_fase-site.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          },
+          {
+            "category": "2nd phase A (XVIII OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/OBB_2022/Fase%202A_prova.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2014,
+        "name": "OBB 2014",
+        "papers": [
+          {
+            "category": "2nd phase (X OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/Provas_OBB/X_OBB_2afase.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2013,
+        "name": "OBB 2013",
+        "papers": [
+          {
+            "category": "2nd phase (IX OBB)",
+            "link": "https://olimpiadasdebiologia.butantan.gov.br/assets/arquivos/provas_gabaritos_classificacoes/Provas_OBB/IX_OBB_2afase.pdf",
+            "majorCategory": "Theory",
+            "note": "In Portuguese. Edition is inferred from the roman numeral (XVIII = 2022); the file host returned HTTP 403 to automated checks, so the link was confirmed through search results instead."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "bbo",
+    "name": "British Biology Olympiad",
+    "shortName": "BBO",
+    "website": "https://ukbiologycompetitions.org/",
+    "desc": "The British Biology Olympiad (BBO) is run by United Kingdom Biology Competitions (UKBC) for students in their final year of pre-university education. Papers are bespoke each year and mark schemes are not published. The papers are copies of the official UKBC-hosted PDFs. Files on this page are stamped mirror copies of papers published by the organisers (source: https://ukbiologycompetitions.org/); all rights remain with the original organisers.",
+    "summary": "UK national biology olympiad for final-year pre-university students, run by UK Biology Competitions.",
+    "icon": "🇬🇧",
+    "tag": "National",
+    "url": "https://ukbiologycompetitions.org/?p=199",
+    "editions": [
+      {
+        "year": 2024,
+        "name": "BBO 2024",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2024/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "BBO 2023",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2023/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "BBO 2022",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2022/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "BBO 2021",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2021/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2020,
+        "name": "BBO 2020",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2020/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "BBO 2019",
+        "papers": [
+          {
+            "category": "Paper 1 and 2",
+            "link": "/boxiv/bbo/2019/paper_1_and_2.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the UKBC copy; no mark scheme is published by the organiser."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "ebo",
+    "name": "Estonian Biology Olympiad",
+    "shortName": "EBO",
+    "website": "https://teaduskool.ut.ee/",
+    "desc": "The Estonian Schools Biology Olympiad is organised by the University of Tartu Science School in three rounds. Only gymnasium (senior) final-round theory questionnaires that are published on the official site are linked here. The year is the end of the school year. Files on this page are stamped mirror copies of papers published by the organisers (source: https://teaduskool.ut.ee/); all rights remain with the original organisers.",
+    "summary": "Estonian school biology olympiad run by the University of Tartu Science School; gymnasium final-round theory papers.",
+    "icon": "🇪🇪",
+    "tag": "National",
+    "url": "https://teaduskool.ut.ee/",
+    "editions": [
+      {
+        "year": 2018,
+        "name": "EBO 2018",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (57th olympiad, questionnaire A)",
+            "link": "/boxiv/ebo/2018/final_round_gymnasium_theory_57th_olympiad_questionnaire_a.pdf",
+            "additionalFiles": [
+              "/boxiv/ebo/2018/final_round_gymnasium_theory_57th_olympiad_questionnaire_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students. Questionnaire B is attached as an additional file."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2015,
+        "name": "EBO 2015",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (54th olympiad, questionnaire A)",
+            "link": "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a.pdf",
+            "additionalFiles": [
+              "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra1.pdf",
+              "/boxiv/ebo/2015/final_round_gymnasium_theory_54th_olympiad_questionnaire_a_extra2.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students. Questionnaire B and its Russian-language version are attached as additional files."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2013,
+        "name": "EBO 2013",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (52nd olympiad, questionnaire A)",
+            "link": "/boxiv/ebo/2013/final_round_gymnasium_theory_52nd_olympiad_questionnaire_a.pdf",
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2010,
+        "name": "EBO 2010",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (49th olympiad)",
+            "link": "/boxiv/ebo/2010/final_round_gymnasium_theory_49th_olympiad.pdf",
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2008,
+        "name": "EBO 2008",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory",
+            "link": "/boxiv/ebo/2008/final_round_gymnasium_theory.pdf",
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2007,
+        "name": "EBO 2007",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (46th olympiad)",
+            "link": "/boxiv/ebo/2007/final_round_gymnasium_theory_46th_olympiad.pdf",
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2006,
+        "name": "EBO 2006",
+        "papers": [
+          {
+            "category": "Final round – gymnasium theory (45th olympiad)",
+            "link": "/boxiv/ebo/2006/final_round_gymnasium_theory_45th_olympiad.pdf",
+            "majorCategory": "Theory",
+            "note": "In Estonian. Final-round (lõppvoor) theory questionnaire for gymnasium students."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "ibo-de",
+    "name": "German Biology Olympiad (IBO selection)",
+    "shortName": "BiologieOlympiade",
+    "website": "https://www.scienceolympiaden.de/ibo",
+    "desc": "The BiologieOlympiade is Germany's four-round selection for the International Biology Olympiad, organised by the Leibniz Institute IPN in Kiel. Round 1 is a take-home task sheet; later rounds are held at IPN Kiel. Only Round 1 task sheets are linked here, in German, from the official ScienceOlympiaden site. The year is the IBO year the selection leads to. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.scienceolympiaden.de/ibo); all rights remain with the original organisers.",
+    "summary": "German national selection for the IBO, run by IPN Kiel. Round 1 is a take-home task sheet (in German).",
+    "icon": "🇩🇪",
+    "tag": "National",
+    "url": "https://www.scienceolympiaden.de/ibo",
+    "editions": [
+      {
+        "year": 2027,
+        "name": "BiologieOlympiade 2027",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2027/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2026,
+        "name": "BiologieOlympiade 2026",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2026/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "BiologieOlympiade 2025",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2025/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "BiologieOlympiade 2024",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2024/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "BiologieOlympiade 2023",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2023/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "BiologieOlympiade 2022",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2022/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "BiologieOlympiade 2018",
+        "papers": [
+          {
+            "category": "Round 1 tasks",
+            "link": "/boxiv/ibo-de/2018/round_1_tasks.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 1 take-home task sheet, in German."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2017,
+        "name": "BiologieOlympiade 2017",
+        "papers": [
+          {
+            "category": "Round 2 exam (at schools, Nov 2016)",
+            "link": "/boxiv/ibo-de/2017/round_2_exam_at_schools_nov_2016.pdf",
+            "majorCategory": "Theory",
+            "note": "Round 2 school exam (Part A: 30 multiple-choice questions, Part B). In German. Selection for the 28th IBO, UK 2017."
           }
         ],
         "problems": []
@@ -1425,6 +2324,1237 @@
             "category": "Theoretical Exam",
             "link": "/boxiv/ibo/1990/th.pdf",
             "solutionLink": "/boxiv/ibo/1990/th_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "no-bo",
+    "name": "Norwegian Biology Olympiad",
+    "shortName": "Biologiolympiaden",
+    "website": "https://www.mn.uio.no/ibv/om/biologi-ol/",
+    "desc": "Biologiolympiaden is Norway's national biology olympiad, organised by the Department of Biosciences at the University of Oslo. Round 1 tasks and answer keys (oppgaver og fasit) are published for each school year. The year is the end of the school year (2025-26 is listed as 2026). Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.mn.uio.no/ibv/om/biologi-ol/); all rights remain with the original organisers.",
+    "summary": "Norway's national biology olympiad, run from the University of Oslo; Round 1 tasks and answer keys (in Norwegian).",
+    "icon": "🇳🇴",
+    "tag": "National",
+    "url": "https://www.mn.uio.no/ibv/om/biologi-ol/R1%20-%20oppgaver%20og%20fasit/",
+    "editions": [
+      {
+        "year": 2027,
+        "name": "Biologiolympiaden 2027",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2027/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2027/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian. Updated version."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2026,
+        "name": "Biologiolympiaden 2026",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2026/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2026/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "Biologiolympiaden 2025",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2025/round_1.pdf",
+            "majorCategory": "Theory",
+            "note": "The answer key (fasit) is listed on the organiser's page but its file returned HTTP 403 when checked, so it is not linked. In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "Biologiolympiaden 2024",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2024/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2024/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "Biologiolympiaden 2023",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2023/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2023/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "Biologiolympiaden 2022",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2022/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2022/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "Biologiolympiaden 2021",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2021/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2021/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2020,
+        "name": "Biologiolympiaden 2020",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2020/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2020/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "Biologiolympiaden 2019",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2019/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2019/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "Biologiolympiaden 2018",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2018/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2018/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2017,
+        "name": "Biologiolympiaden 2017",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2017/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2017/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2016,
+        "name": "Biologiolympiaden 2016",
+        "papers": [
+          {
+            "category": "Round 1",
+            "link": "/boxiv/no-bo/2016/round_1.pdf",
+            "solutionLink": "/boxiv/no-bo/2016/round_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "In Norwegian."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "onb-ro",
+    "name": "Romanian National Biology Olympiad",
+    "shortName": "ONB-RO",
+    "website": "https://www.edu.ro/",
+    "desc": "The Olimpiada Națională de Biologie is organised by the Romanian Ministry of Education. The national-stage subject sheets and marking schemes (barem) here are copies of files republished by the Edupedu and HotNews news sites, because the ministry's own copies were not found. All papers are in Romanian. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.edu.ro/); all rights remain with the original organisers.",
+    "summary": "Romania's national biology olympiad (Olimpiada Națională de Biologie), national stage subjects and marking schemes (in Romanian).",
+    "icon": "🇷🇴",
+    "tag": "National",
+    "url": "https://www.edupedu.ro/",
+    "editions": [
+      {
+        "year": 2026,
+        "name": "ONB-RO 2026",
+        "papers": [
+          {
+            "category": "Grade XII – Theory",
+            "link": "/boxiv/onb-ro/2026/grade_xii_theory.pdf",
+            "solutionLink": "/boxiv/onb-ro/2026/grade_xii_theory_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "ONB-RO 2024",
+        "papers": [
+          {
+            "category": "Grade IX – Theory",
+            "link": "/boxiv/onb-ro/2024/grade_ix_theory.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_ix_theory_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade IX – Practical",
+            "link": "/boxiv/onb-ro/2024/grade_ix_practical.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_ix_practical_sol.pdf",
+            "majorCategory": "Practical",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade X – Theory",
+            "link": "/boxiv/onb-ro/2024/grade_x_theory.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_x_theory_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade X – Practical",
+            "link": "/boxiv/onb-ro/2024/grade_x_practical.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_x_practical_sol.pdf",
+            "majorCategory": "Practical",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade XI – Theory",
+            "link": "/boxiv/onb-ro/2024/grade_xi_theory.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_xi_theory_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade XI – Practical",
+            "link": "/boxiv/onb-ro/2024/grade_xi_practical.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_xi_practical_sol.pdf",
+            "majorCategory": "Practical",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade XII – Theory",
+            "link": "/boxiv/onb-ro/2024/grade_xii_theory.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_xii_theory_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          },
+          {
+            "category": "Grade XII – Practical",
+            "link": "/boxiv/onb-ro/2024/grade_xii_practical.pdf",
+            "solutionLink": "/boxiv/onb-ro/2024/grade_xii_practical_sol.pdf",
+            "majorCategory": "Practical",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "ONB-RO 2023",
+        "papers": [
+          {
+            "category": "Grade XII – Theory",
+            "link": "/boxiv/onb-ro/2023/grade_xii_theory.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the Edupedu news site, which republished the official subjects and marking schemes; the Ministry of Education copy was not located. In Romanian. Only the subject sheet was found."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2015,
+        "name": "ONB-RO 2015",
+        "papers": [
+          {
+            "category": "Grade XII – Theory",
+            "link": "/boxiv/onb-ro/2015/grade_xii_theory.pdf",
+            "majorCategory": "Theory",
+            "note": "Mirror of the copy published by the HotNews news site, which republished the official subject sheet; the Ministry of Education copy was not located. In Romanian. Only the subject sheet was found."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "nso-za",
+    "name": "South African National Science Olympiad (Life Sciences)",
+    "shortName": "NSO Life Sciences",
+    "website": "https://www.saasta.ac.za/",
+    "desc": "The National Science Olympiad is run by the South African Agency for Science and Technology Advancement (SAASTA) of the NRF. Its Life Sciences paper is multiple choice. Files on this page are copies of the question papers, solutions and memoranda published on the SAASTA site. Papers for 2011-2017 are listed on an older SAASTA host that is no longer reachable and are not included. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.saasta.ac.za/); all rights remain with the original organisers.",
+    "summary": "Life Sciences paper of the NRF-SAASTA National Science Olympiad for grades 10-11, in English and Afrikaans.",
+    "icon": "🇿🇦",
+    "tag": "National",
+    "url": "https://www.saasta.ac.za/competitions/national-science-olympiad/",
+    "editions": [
+      {
+        "year": 2025,
+        "name": "NSO Life Sciences 2025",
+        "papers": [
+          {
+            "category": "English",
+            "link": "/boxiv/nso-za/2025/english.pdf",
+            "majorCategory": "Theory",
+            "note": "No memorandum is listed on the organiser's page for 2025."
+          },
+          {
+            "category": "Afrikaans",
+            "link": "/boxiv/nso-za/2025/afrikaans.pdf",
+            "majorCategory": "Theory",
+            "note": "No memorandum is listed on the organiser's page for 2025."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "NSO Life Sciences 2024",
+        "papers": [
+          {
+            "category": "English",
+            "link": "/boxiv/nso-za/2024/english.pdf",
+            "solutionLink": "/boxiv/nso-za/2024/english_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/nso-za/2024/english_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Solutions (Q1-100) is the main solutions file; the memorandum is attached as an additional file."
+          },
+          {
+            "category": "Afrikaans",
+            "link": "/boxiv/nso-za/2024/afrikaans.pdf",
+            "solutionLink": "/boxiv/nso-za/2024/afrikaans_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "NSO Life Sciences 2023",
+        "papers": [
+          {
+            "category": "English",
+            "link": "/boxiv/nso-za/2023/english.pdf",
+            "solutionLink": "/boxiv/nso-za/2023/english_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/nso-za/2023/english_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "The memorandum is attached as an additional file."
+          },
+          {
+            "category": "Afrikaans",
+            "link": "/boxiv/nso-za/2023/afrikaans.pdf",
+            "solutionLink": "/boxiv/nso-za/2023/afrikaans_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "NSO Life Sciences 2022",
+        "papers": [
+          {
+            "category": "English",
+            "link": "/boxiv/nso-za/2022/english.pdf",
+            "majorCategory": "Theory",
+            "note": "The organiser's 2022 solutions are only published as a Word file, so none is linked."
+          },
+          {
+            "category": "Afrikaans",
+            "link": "/boxiv/nso-za/2022/afrikaans.pdf",
+            "majorCategory": "Theory",
+            "note": "The organiser's 2022 solutions are only published as a Word file, so none is linked."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "NSO Life Sciences 2021",
+        "papers": [
+          {
+            "category": "English",
+            "link": "/boxiv/nso-za/2021/english.pdf",
+            "solutionLink": "/boxiv/nso-za/2021/english_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Solutions language is not stated on the organiser's page."
+          },
+          {
+            "category": "Afrikaans",
+            "link": "/boxiv/nso-za/2021/afrikaans.pdf",
+            "solutionLink": "/boxiv/nso-za/2021/english_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Solutions language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "NSO Life Sciences 2019",
+        "papers": [
+          {
+            "category": "Memorandum only",
+            "solutionLink": "/boxiv/nso-za/2019/memorandum_only_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "The 2019 question paper is published only as a Word (.docx) file on the organiser's page, so only the memorandum is linked."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "sl-bo",
+    "name": "Sri Lankan Biology Olympiad",
+    "shortName": "SLBO",
+    "website": "https://www.iobsl.org/",
+    "desc": "The Sri Lankan Biology Olympiad (SLBO) is organised by the Institute of Biology, Sri Lanka and selects the national team for the International Biology Olympiad. Each year's paper is published in Sinhala, Tamil and English with a marking scheme. Files on this page are copies of the iobsl.org past-paper archive. Practice 'model papers' published for 2008 and 2009 are not included. Files on this page are stamped mirror copies of papers published by the organisers (source: https://www.iobsl.org/); all rights remain with the original organisers.",
+    "summary": "Sri Lanka's national biology olympiad, run by the Institute of Biology Sri Lanka; papers in Sinhala, Tamil and English.",
+    "icon": "🇱🇰",
+    "tag": "National",
+    "url": "http://www.iobsl.org/sri-lankan-biology-olympiad-past-examination-papers",
+    "editions": [
+      {
+        "year": 2026,
+        "name": "SLBO 2026",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2026/sinhala.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2026/tamil.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "English (paper with marking scheme)",
+            "link": "/boxiv/sl-bo/2026/english_paper_with_marking_scheme.pdf",
+            "majorCategory": "Theory",
+            "note": "Single file containing the paper and its marking scheme."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "SLBO 2025",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2025/sinhala.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2025/tamil.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "English (paper with marking scheme)",
+            "link": "/boxiv/sl-bo/2025/english_paper_with_marking_scheme.pdf",
+            "majorCategory": "Theory",
+            "note": "Single file containing the paper and its marking scheme."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "SLBO 2024",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2024/sinhala.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2024/tamil.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2024/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2024/english_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "SLBO 2023",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2023/sinhala.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2023/tamil.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "SLBO 2022",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2022/sinhala.pdf",
+            "solutionLink": "/boxiv/sl-bo/2022/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2022/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2022/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2022/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2022/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "SLBO 2021",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2021/sinhala.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2021/tamil.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2021/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2021/english_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2020,
+        "name": "SLBO 2020",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2020/sinhala.pdf",
+            "solutionLink": "/boxiv/sl-bo/2020/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2020/sinhala_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme and answer sheet language are not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2020/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2020/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2020/sinhala_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme and answer sheet language are not stated on the organiser's page."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2020/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2020/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2020/sinhala_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme and answer sheet language are not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "SLBO 2019",
+        "papers": [
+          {
+            "category": "Sinhala (Parts A and B)",
+            "link": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b.pdf",
+            "solutionLink": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme and answer sheet language are not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (Part A)",
+            "link": "/boxiv/sl-bo/2019/tamil_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_ans.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2019/tamil_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme and answer sheet language are not stated on the organiser's page."
+          },
+          {
+            "category": "English (Parts A and B)",
+            "link": "/boxiv/sl-bo/2019/english_parts_a_and_b.pdf",
+            "solutionLink": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2019/sinhala_parts_a_and_b_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme and answer sheet language are not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "SLBO 2018",
+        "papers": [
+          {
+            "category": "Sinhala (Part A)",
+            "link": "/boxiv/sl-bo/2018/sinhala_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2018/sinhala_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (Part A)",
+            "link": "/boxiv/sl-bo/2018/tamil_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2018/tamil_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English (Part A)",
+            "link": "/boxiv/sl-bo/2018/english_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2018/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2018/english_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2017,
+        "name": "SLBO 2017",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2017/sinhala.pdf",
+            "solutionLink": "/boxiv/sl-bo/2017/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2017/sinhala_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2017/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2017/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2017/tamil_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2017/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2017/sinhala_sol.pdf",
+            "answerSheet": "/boxiv/sl-bo/2017/english_ans.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2016,
+        "name": "SLBO 2016",
+        "papers": [
+          {
+            "category": "Sinhala (Part A, MCQ)",
+            "link": "/boxiv/sl-bo/2016/sinhala_part_a_mcq.pdf",
+            "solutionLink": "/boxiv/sl-bo/2016/sinhala_part_a_mcq_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2016/sinhala_part_a_mcq_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2016/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2016/sinhala_part_a_mcq_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2016/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2016/sinhala_part_a_mcq_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2015,
+        "name": "SLBO 2015",
+        "papers": [
+          {
+            "category": "Sinhala (Part A)",
+            "link": "/boxiv/sl-bo/2015/sinhala_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2015/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2015/sinhala_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (Parts A and B)",
+            "link": "/boxiv/sl-bo/2015/tamil_parts_a_and_b.pdf",
+            "solutionLink": "/boxiv/sl-bo/2015/sinhala_part_a_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English (Part A)",
+            "link": "/boxiv/sl-bo/2015/english_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2015/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2015/english_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2014,
+        "name": "SLBO 2014",
+        "papers": [
+          {
+            "category": "Sinhala (Paper 1)",
+            "link": "/boxiv/sl-bo/2014/sinhala_paper_1.pdf",
+            "solutionLink": "/boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2014/sinhala_paper_1_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Paper 2 is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (pages 1-2)",
+            "link": "/boxiv/sl-bo/2014/tamil_pages_1_2.pdf",
+            "solutionLink": "/boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra1.pdf",
+              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra2.pdf",
+              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra3.pdf",
+              "/boxiv/sl-bo/2014/tamil_pages_1_2_extra4.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "The Tamil paper is published in five page-range files; the remaining four are attached as additional files. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English (Papers 1 and 2)",
+            "link": "/boxiv/sl-bo/2014/english_papers_1_and_2.pdf",
+            "solutionLink": "/boxiv/sl-bo/2014/sinhala_paper_1_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2013,
+        "name": "SLBO 2013",
+        "papers": [
+          {
+            "category": "Sinhala (Paper 1, MCQ)",
+            "link": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq.pdf",
+            "solutionLink": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Paper 2 (short answers) is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (Papers 1 and 2)",
+            "link": "/boxiv/sl-bo/2013/tamil_papers_1_and_2.pdf",
+            "solutionLink": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English (Papers 1 and 2)",
+            "link": "/boxiv/sl-bo/2013/english_papers_1_and_2.pdf",
+            "solutionLink": "/boxiv/sl-bo/2013/sinhala_paper_1_mcq_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2012,
+        "name": "SLBO 2012",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2012/sinhala.pdf",
+            "solutionLink": "/boxiv/sl-bo/2012/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2012/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2012/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2012/english.pdf",
+            "solutionLink": "/boxiv/sl-bo/2012/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2011,
+        "name": "SLBO 2011",
+        "papers": [
+          {
+            "category": "Sinhala (Part A)",
+            "link": "/boxiv/sl-bo/2011/sinhala_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2011/sinhala_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil (Part A)",
+            "link": "/boxiv/sl-bo/2011/tamil_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2011/tamil_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "English (Part A)",
+            "link": "/boxiv/sl-bo/2011/english_part_a.pdf",
+            "solutionLink": "/boxiv/sl-bo/2011/sinhala_part_a_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2011/english_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file. Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2010,
+        "name": "SLBO 2010",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2010/sinhala.pdf",
+            "answerSheet": "/boxiv/sl-bo/2010/sinhala_ans.pdf",
+            "majorCategory": "Theory"
+          },
+          {
+            "category": "Tamil (Part A)",
+            "link": "/boxiv/sl-bo/2010/tamil_part_a.pdf",
+            "answerSheet": "/boxiv/sl-bo/2010/tamil_part_a_ans.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2010/tamil_part_a_extra1.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B is attached as an additional file."
+          },
+          {
+            "category": "English",
+            "link": "/boxiv/sl-bo/2010/english.pdf",
+            "answerSheet": "/boxiv/sl-bo/2010/english_ans.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2009,
+        "name": "SLBO 2009",
+        "papers": [
+          {
+            "category": "Sinhala",
+            "link": "/boxiv/sl-bo/2009/sinhala.pdf",
+            "solutionLink": "/boxiv/sl-bo/2009/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          },
+          {
+            "category": "Tamil",
+            "link": "/boxiv/sl-bo/2009/tamil.pdf",
+            "solutionLink": "/boxiv/sl-bo/2009/sinhala_sol.pdf",
+            "majorCategory": "Theory",
+            "note": "Marking scheme language is not stated on the organiser's page."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2008,
+        "name": "SLBO 2008",
+        "papers": [
+          {
+            "category": "Sinhala (Part A, MCQ)",
+            "link": "/boxiv/sl-bo/2008/sinhala_part_a_mcq.pdf",
+            "solutionLink": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra1.pdf",
+              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B paper and Part B marking scheme are attached as additional files."
+          },
+          {
+            "category": "Tamil (Part A, MCQ)",
+            "link": "/boxiv/sl-bo/2008/tamil_part_a_mcq.pdf",
+            "solutionLink": "/boxiv/sl-bo/2008/sinhala_part_a_mcq_sol.pdf",
+            "additionalFiles": [
+              "/boxiv/sl-bo/2008/tamil_part_a_mcq_extra1.pdf",
+              "/boxiv/sl-bo/2008/sinhala_part_a_mcq_extra2.pdf"
+            ],
+            "majorCategory": "Theory",
+            "note": "Part B paper and Part B marking scheme are attached as additional files."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "tr-bo",
+    "name": "Turkish National Biology Olympiad (TÜBİTAK)",
+    "shortName": "TÜBİTAK Biology",
+    "website": "https://bilimolimpiyatlari.tubitak.gov.tr/",
+    "desc": "The Ulusal Biyoloji Olimpiyatı (from 2020 part of the Bilim Olimpiyatları) is run by TÜBİTAK's science olympiad programme. The papers are copies of first- and second-stage question booklets from the official site. File names on that site are random codes, so each file was opened and labelled from its own header. Files on this page are stamped mirror copies of papers published by the organisers (source: https://bilimolimpiyatlari.tubitak.gov.tr/); all rights remain with the original organisers.",
+    "summary": "Turkey's national biology olympiad run by TÜBİTAK; first- and second-stage exam booklets (in Turkish).",
+    "icon": "🇹🇷",
+    "tag": "National",
+    "url": "https://bilimolimpiyatlari.tubitak.gov.tr/",
+    "editions": [
+      {
+        "year": 2024,
+        "name": "TÜBİTAK Biology 2024",
+        "papers": [
+          {
+            "category": "First stage (student booklet)",
+            "link": "/boxiv/tr-bo/2024/first_stage_student_booklet.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          },
+          {
+            "category": "Second stage (booklet A, 19 Dec 2024)",
+            "link": "/boxiv/tr-bo/2024/second_stage_booklet_a_19_dec_2024.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2023,
+        "name": "TÜBİTAK Biology 2023",
+        "papers": [
+          {
+            "category": "First stage (booklet A)",
+            "link": "/boxiv/tr-bo/2023/first_stage_booklet_a.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          },
+          {
+            "category": "Second stage (booklet A, 19 Dec 2023)",
+            "link": "/boxiv/tr-bo/2023/second_stage_booklet_a_19_dec_2023.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2022,
+        "name": "TÜBİTAK Biology 2022",
+        "papers": [
+          {
+            "category": "First stage (booklet A, 21 May 2022)",
+            "link": "/boxiv/tr-bo/2022/first_stage_booklet_a_21_may_2022.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish. This file appears to include worked solutions (CEVAP lines)."
+          },
+          {
+            "category": "Second stage (booklet A, 20 Dec 2022)",
+            "link": "/boxiv/tr-bo/2022/second_stage_booklet_a_20_dec_2022.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2021,
+        "name": "TÜBİTAK Biology 2021",
+        "papers": [
+          {
+            "category": "First stage (booklet A, 3 Jul 2021)",
+            "link": "/boxiv/tr-bo/2021/first_stage_booklet_a_3_jul_2021.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          },
+          {
+            "category": "Second stage (booklet A)",
+            "link": "/boxiv/tr-bo/2021/second_stage_booklet_a.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish. Header reads '29. Ulusal Biyoloji Olimpiyatı - 2021 İkinci Aşama Sınavı'."
+          },
+          {
+            "category": "Second stage (booklet A, exam dated 8 Jan 2022)",
+            "link": "/boxiv/tr-bo/2021/second_stage_booklet_a_exam_dated_8_jan_2022.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish. Header reads 'İkinci Aşama Sınavı 2022'; the exam date is 8 Jan 2022."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "TÜBİTAK Biology 2019",
+        "papers": [
+          {
+            "category": "First stage (booklet A with answer keys, 4 May 2019)",
+            "link": "/boxiv/tr-bo/2019/first_stage_booklet_a_with_answer_keys_4_may_2019.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish. The file opens with the answer keys for booklets A and B, followed by the question booklet."
+          },
+          {
+            "category": "Second stage (booklet A, 22 Dec 2019)",
+            "link": "/boxiv/tr-bo/2019/second_stage_booklet_a_22_dec_2019.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "TÜBİTAK Biology 2018",
+        "papers": [
+          {
+            "category": "Second stage (booklet A, 25 Nov 2018)",
+            "link": "/boxiv/tr-bo/2018/second_stage_booklet_a_25_nov_2018.pdf",
+            "majorCategory": "Theory",
+            "note": "In Turkish."
+          }
+        ],
+        "problems": []
+      }
+    ]
+  },
+  {
+    "id": "nbc",
+    "name": "University of Toronto National Biology Competition",
+    "shortName": "NBC",
+    "website": "https://biocomp.utoronto.ca/",
+    "desc": "The University of Toronto National Biology Competition (NBC) is a multiple-choice biology exam for secondary students, held since 1995. Beginning in 2003 it served as the qualifying exam for the Canadian Biology Olympiad Training Camp. Links on this page go to the exams and answer keys published on the official NBC website. Files on this page are stamped mirror copies of papers published by the organisers (source: https://biocomp.utoronto.ca/); all rights remain with the original organisers.",
+    "summary": "Canadian national biology exam run by the University of Toronto; historically the qualifier for the Canadian Biology Olympiad.",
+    "icon": "🇨🇦",
+    "tag": "National",
+    "url": "https://biocomp.utoronto.ca/exams/",
+    "editions": [
+      {
+        "year": 2026,
+        "name": "NBC 2026",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2026/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2026/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2025,
+        "name": "NBC 2025",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2025/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2025/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2024,
+        "name": "NBC 2024",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2024/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2024/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2019,
+        "name": "NBC 2019",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2019/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2019/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2018,
+        "name": "NBC 2018",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2018/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2018/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2017,
+        "name": "NBC 2017",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2017/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2017/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2016,
+        "name": "NBC 2016",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2016/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2016/exam_sol.pdf",
+            "majorCategory": "Theory"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "year": 2015,
+        "name": "NBC 2015",
+        "papers": [
+          {
+            "category": "Exam",
+            "link": "/boxiv/nbc/2015/exam.pdf",
+            "solutionLink": "/boxiv/nbc/2015/exam_sol.pdf",
             "majorCategory": "Theory"
           }
         ],

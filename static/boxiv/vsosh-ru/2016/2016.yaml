@@ -1,0 +1,20 @@
+name: ВсОШ Biology 2016
+papers:
+- category: Grade 9 – Theory
+  link: /boxiv/vsosh-ru/2016/grade_9_theory.pdf
+  solutionLink: /boxiv/vsosh-ru/2016/grade_9_theory_sol.pdf
+  majorCategory: Theory
+- category: Grade 9 – Practical
+  link: /boxiv/vsosh-ru/2016/grade_9_practical.pdf
+  majorCategory: Practical
+- category: Grade 10 – Practical
+  link: /boxiv/vsosh-ru/2016/grade_10_practical.pdf
+  majorCategory: Practical
+- category: Grade 11 – Practical
+  link: /boxiv/vsosh-ru/2016/grade_11_practical.pdf
+  majorCategory: Practical
+- category: Grades 10–11 – Theory
+  link: /boxiv/vsosh-ru/2016/grades_1011_theory.pdf
+  solutionLink: /boxiv/vsosh-ru/2016/grades_1011_theory_sol.pdf
+  majorCategory: Theory
+problems: []

@@ -1,0 +1,18 @@
+name: SLBO 2012
+papers:
+- category: Sinhala
+  link: /boxiv/sl-bo/2012/sinhala.pdf
+  solutionLink: /boxiv/sl-bo/2012/sinhala_sol.pdf
+  majorCategory: Theory
+  note: Marking scheme language is not stated on the organiser's page.
+- category: Tamil
+  link: /boxiv/sl-bo/2012/tamil.pdf
+  solutionLink: /boxiv/sl-bo/2012/sinhala_sol.pdf
+  majorCategory: Theory
+  note: Marking scheme language is not stated on the organiser's page.
+- category: English
+  link: /boxiv/sl-bo/2012/english.pdf
+  solutionLink: /boxiv/sl-bo/2012/sinhala_sol.pdf
+  majorCategory: Theory
+  note: Marking scheme language is not stated on the organiser's page.
+problems: []
